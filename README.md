@@ -19,6 +19,7 @@ XControl brings back per-game graphics settings for Mesa drivers, and covers dis
 - [Troubleshooting](#troubleshooting)
 - [Limitations](#limitations)
 - [Development](#development)
+- [How XControl is made](#how-xcontrol-is-made)
 - [License](#license)
 
 ---
@@ -161,6 +162,10 @@ About & Tools → **Check & Backup** → **Save a backup…** writes all of XCon
 ## Development
 
 `make check` runs the tests and the translation checks. [Translations](docs/translations.md) explains how to add a language, and [CHANGELOG.md](CHANGELOG.md) lists the changes.
+
+## How XControl is made
+
+XControl is developed with AI assistance for writing code and looking up AMD, Intel, Mesa and DualSense interfaces. I direct the work, review the changes and test them against real hardware where available, along with `make check` (unit tests, translation checks and mock harnesses such as `tests/fake_ratbagd.py` and `tests/fake_xinput.py`) and user reports. [`CHANGELOG.md`](CHANGELOG.md) lists each release's changes.
 
 ## License
 
